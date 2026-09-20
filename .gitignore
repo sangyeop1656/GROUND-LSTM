@@ -206,6 +206,16 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Keep local datasets and trained artifacts out of Git.
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/generated/*
+!/data/generated/.gitkeep
+/models/*
+!/models/.gitkeep
+
 # PyPI configuration file
 .pypirc
 
