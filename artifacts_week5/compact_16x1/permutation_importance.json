@@ -1,0 +1,42 @@
+{
+  "interpretation": "가상 validation 데이터 내 의존도이며 인과관계 또는 현장 중요도가 아님",
+  "base_validation_pr_auc": 0.47663597265985913,
+  "sensors": {
+    "ground_potential_a": {
+      "validation_pr_auc_after_permutation": 0.2942061014762834,
+      "pr_auc_drop": 0.18242987118357573
+    },
+    "ground_potential_b": {
+      "validation_pr_auc_after_permutation": 0.4379897160551346,
+      "pr_auc_drop": 0.03864625660472454
+    },
+    "leakage_current": {
+      "validation_pr_auc_after_permutation": 0.16370542107932112,
+      "pr_auc_drop": 0.312930551580538
+    },
+    "limiting_temperature_a": {
+      "validation_pr_auc_after_permutation": 0.44613296628502047,
+      "pr_auc_drop": 0.03050300637483866
+    },
+    "limiting_temperature_b": {
+      "validation_pr_auc_after_permutation": 0.4940632999482951,
+      "pr_auc_drop": -0.01742732728843599
+    },
+    "limiting_temperature_c": {
+      "validation_pr_auc_after_permutation": 0.41838952254578704,
+      "pr_auc_drop": 0.05824645011407209
+    },
+    "relative_humidity": {
+      "validation_pr_auc_after_permutation": 0.47166794033916193,
+      "pr_auc_drop": 0.004968032320697202
+    },
+    "ambient_temperature": {
+      "validation_pr_auc_after_permutation": 0.45752512081026897,
+      "pr_auc_drop": 0.01911085184959016
+    },
+    "input_voltage": {
+      "validation_pr_auc_after_permutation": 0.47559743332627535,
+      "pr_auc_drop": 0.0010385393335837767
+    }
+  }
+}

@@ -215,6 +215,8 @@ tempCodeRunnerFile.py
 !/data/generated/.gitkeep
 /models/*
 !/models/.gitkeep
+/artifacts/*
+/artifacts_all_sensors/*
 
 # PyPI configuration file
 .pypirc

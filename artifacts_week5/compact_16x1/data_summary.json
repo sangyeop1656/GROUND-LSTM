@@ -1,0 +1,30 @@
+{
+  "train": {
+    "scenarios": 40,
+    "windows": 2969,
+    "positive": 160,
+    "negative": 2809,
+    "positive_ratio": 0.05389019872010778
+  },
+  "validation": {
+    "scenarios": 10,
+    "windows": 743,
+    "positive": 40,
+    "negative": 703,
+    "positive_ratio": 0.05383580080753701
+  },
+  "test": {
+    "scenarios": 10,
+    "windows": 742,
+    "positive": 40,
+    "negative": 702,
+    "positive_ratio": 0.05390835579514825
+  },
+  "hard_test": {
+    "scenarios": 10,
+    "windows": 741,
+    "positive": 40,
+    "negative": 701,
+    "positive_ratio": 0.05398110661268556
+  }
+}

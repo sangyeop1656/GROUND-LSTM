@@ -1,0 +1,50 @@
+{
+  "project": {
+    "name": "GROUND-LSTM virtual threshold-exceedance prototype",
+    "seed": 20261002,
+    "output_dir": "artifacts"
+  },
+  "company_provided": {
+    "ground_potential_a_b": {"range": [0.0, 50.0], "unit": "V AC", "sampling_interval": "100ms", "threshold_raw": 2, "threshold_unit_confirmed": false, "operator_confirmed": false},
+    "leakage_current": {"range": [0.001, 1.0], "unit": "A", "sampling_interval": "1s", "threshold": 0.001},
+    "limiting_element_temperature_a_b_c": {"range": [25.0, 150.0], "unit": "degC", "sampling_interval": "60s", "threshold": 25.0, "threshold_meaning_confirmed": false},
+    "relative_humidity": {"range": [20.0, 90.0], "unit": "%", "sampling_interval": null, "sampling_interval_note": "원본 표의 60초/60분 표기 재확인 필요", "threshold": 60.0},
+    "ambient_temperature": {"range": [-20.0, 80.0], "unit": "degC", "sampling_interval": null, "sampling_interval_note": "원본 표의 60초/60분 표기 재확인 필요", "purpose": "비교값"},
+    "input_voltage": {"range": [0.0, 1500.0], "unit": null, "sampling_interval": "1s", "purpose": "사용전압 비교", "unit_and_rated_voltage_confirmed": false},
+    "lightning_sensor": {"range": [0, 1], "values": {"H": 1, "L": 0}, "sampling_interval": "100ms", "event_meaning_confirmed": false}
+  },
+  "experimental_assumptions": {
+    "active_sensors": ["ground_potential_a", "ground_potential_b"],
+    "threshold_v": 2.0,
+    "threshold_operator": ">=",
+    "raw_interval_ms": 100,
+    "model_interval_seconds": 1,
+    "history_seconds": 60,
+    "future_horizon_seconds": 10
+  },
+  "preprocessing": {
+    "minimum_raw_coverage": 1.0,
+    "exclude_gap_longer_than_seconds": 2,
+    "rolling_mean_seconds": 5
+  },
+  "generation": {
+    "small": {"scenarios_per_pattern": 5, "duration_seconds": 140, "hard_scenarios_per_pattern": 1},
+    "standard": {"scenarios_per_pattern": 20, "duration_seconds": 240, "hard_scenarios_per_pattern": 3},
+    "normal_noise_range": [0.008, 0.035],
+    "normal_slope_range": [0.012, 0.035],
+    "hard_noise_range": [0.045, 0.08],
+    "hard_slope_range": [0.04, 0.075]
+  },
+  "split": {"train": 0.70, "validation": 0.15, "test": 0.15},
+  "training": {
+    "hidden_size": 24,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "max_epochs": 20,
+    "patience": 4,
+    "classification_threshold": 0.5,
+    "tune_threshold_on_validation": false
+  }
+}

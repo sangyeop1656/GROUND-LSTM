@@ -1,0 +1,63 @@
+{
+  "warning": "가상 생성 규칙 기반 시연이며 실제 낙뢰 예측 성능이 아닙니다.",
+  "demo_seed": 20261014,
+  "trained_seed": 20261003,
+  "uses_new_synthetic_data": true,
+  "model_artifacts": "C:\\Users\\kim\\Documents\\GitHub\\GROUND-LSTM\\artifacts_week5\\compact_16x1",
+  "input_shape": [
+    60,
+    80
+  ],
+  "threshold": 0.65,
+  "scenarios": [
+    {
+      "scenario_id": "normal-all_stable-000",
+      "pattern": "all_stable",
+      "threshold": 0.65,
+      "prediction_windows": 86,
+      "event_time_second": null,
+      "first_alarm_second": null,
+      "detected_within_10_seconds": false,
+      "detection_alarm_second": null,
+      "lead_seconds": null,
+      "alarm_windows": 0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 76,
+      "fn": 0
+    },
+    {
+      "scenario_id": "normal-ground_rise_then_h-000",
+      "pattern": "ground_rise_then_h",
+      "threshold": 0.65,
+      "prediction_windows": 80,
+      "event_time_second": 100.0,
+      "first_alarm_second": 85.0,
+      "detected_within_10_seconds": true,
+      "detection_alarm_second": 90.0,
+      "lead_seconds": 10.0,
+      "alarm_windows": 22,
+      "tp": 10,
+      "fp": 12,
+      "tn": 48,
+      "fn": 0
+    },
+    {
+      "scenario_id": "normal-transient_sensor_spike_no_h-000",
+      "pattern": "transient_sensor_spike_no_h",
+      "threshold": 0.65,
+      "prediction_windows": 86,
+      "event_time_second": null,
+      "first_alarm_second": null,
+      "detected_within_10_seconds": false,
+      "detection_alarm_second": null,
+      "lead_seconds": null,
+      "alarm_windows": 0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 76,
+      "fn": 0
+    }
+  ],
+  "plot": "C:\\Users\\kim\\Documents\\GitHub\\GROUND-LSTM\\artifacts_week5_demo\\week5_demo_replay.png"
+}

@@ -1,0 +1,15 @@
+{
+  "raw_sensor_columns": [
+    "ground_potential_a",
+    "ground_potential_b",
+    "leakage_current",
+    "limiting_temperature_a",
+    "limiting_temperature_b",
+    "limiting_temperature_c",
+    "relative_humidity",
+    "ambient_temperature",
+    "input_voltage",
+    "lightning_state"
+  ],
+  "target_only": "lightning_state"
+}

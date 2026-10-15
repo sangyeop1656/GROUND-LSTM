@@ -1,0 +1,66 @@
+{
+  "train": {
+    "patterns": [
+      "all_stable",
+      "ground_rise_then_h",
+      "humidity_cross_no_h",
+      "input_voltage_fluctuation_no_h",
+      "leakage_rise_then_h",
+      "multi_sensor_approach_recover_no_h",
+      "multi_sensor_then_h",
+      "sudden_h_without_precursor",
+      "temperature_rise_no_h",
+      "transient_sensor_spike_no_h"
+    ],
+    "positive_scenarios": 16,
+    "negative_scenarios": 24
+  },
+  "validation": {
+    "patterns": [
+      "all_stable",
+      "ground_rise_then_h",
+      "humidity_cross_no_h",
+      "input_voltage_fluctuation_no_h",
+      "leakage_rise_then_h",
+      "multi_sensor_approach_recover_no_h",
+      "multi_sensor_then_h",
+      "sudden_h_without_precursor",
+      "temperature_rise_no_h",
+      "transient_sensor_spike_no_h"
+    ],
+    "positive_scenarios": 4,
+    "negative_scenarios": 6
+  },
+  "test": {
+    "patterns": [
+      "all_stable",
+      "ground_rise_then_h",
+      "humidity_cross_no_h",
+      "input_voltage_fluctuation_no_h",
+      "leakage_rise_then_h",
+      "multi_sensor_approach_recover_no_h",
+      "multi_sensor_then_h",
+      "sudden_h_without_precursor",
+      "temperature_rise_no_h",
+      "transient_sensor_spike_no_h"
+    ],
+    "positive_scenarios": 4,
+    "negative_scenarios": 6
+  },
+  "hard_test": {
+    "patterns": [
+      "all_stable",
+      "ground_rise_then_h",
+      "humidity_cross_no_h",
+      "input_voltage_fluctuation_no_h",
+      "leakage_rise_then_h",
+      "multi_sensor_approach_recover_no_h",
+      "multi_sensor_then_h",
+      "sudden_h_without_precursor",
+      "temperature_rise_no_h",
+      "transient_sensor_spike_no_h"
+    ],
+    "positive_scenarios": 4,
+    "negative_scenarios": 6
+  }
+}

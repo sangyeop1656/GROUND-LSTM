@@ -1,1 +1,7 @@
-# This module will create time-series datasets from lightning protection sensor data.
+"""Compatibility entry point for synthetic dataset generation."""
+
+from ground_lstm.cli import main
+
+
+if __name__ == "__main__":
+    main()
